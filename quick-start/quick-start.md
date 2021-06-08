@@ -19,7 +19,7 @@ Instantiating a `HiveMindBridge` object is done using the class' only constructo
 HiveMindBridge(int tcpPort, ILogger& logger)
 ```
 
-HiveMindBridge uses a TCP socket underneath and requires that the user provide a port for the connection. The second input argument is a logger that must be injected. The logger must implement the `ILogger` interface (a basic working implementation can be found [here](logger.md)).
+HiveMindBridge uses a TCP socket underneath and requires that the user provide a port for the connection. The second input argument is a logger that must be injected. The logger must implement the `ILogger` interface (a basic working implementation can be found [here](.wiki/logger.md)).
 
 ## Full example
 
