@@ -1,9 +1,9 @@
 # Quickstart
 
-This page presents an overview of the steps necessary in order to start a minimal implementation of HiveMindBridge. In order to do so, let us first describe the scenario that this quickstart guide aims to accomplish.
+This page presents an overview of the steps necessary in order to start a minimal implementation of HiveMindBridge. Let us first describe the scenario that this quickstart guide aims to accomplish.
 
-We will instantiate HiveMindBridge on a robot that has moving capabilities in 2D. The robot will expose two simple functions. Both functions are callable by other swarm agents or by the robot's HiveBoard:
-* `moveBy(int x, int y)`: this function will forward moving commands to the robot's navigtion stack. `moveBy` is the entrypoint to control the robot's position externally. The function does not return any payload.
+We will instantiate HiveMindBridge on a robot that has moving capabilities in 2D. The robot will expose two simple functions to the swarm. Both functions are callable by other swarm agents or by the robot's HiveBoard:
+* `moveBy(int x, int y)`: this function will forward moving commands to the robot's navigtion stack. `moveBy` is the entrypoint to control the robot's position remotely. The function does not return any payload.
 * `getStatus()`: this function will return some payload containing some information about the robot's state.
 
 This (minimal) configuration will yield a simple robot that can be remote-controlled and that can inform on its state.
@@ -19,7 +19,7 @@ Instantiating a `HiveMindBridge` object is done using the class' only constructo
 HiveMindBridge(int tcpPort, ILogger& logger)
 ```
 
-HiveMindBridge uses a TCP socket underneath and requires that the user provide a port for the connection. The second input argument is a logger that must be injected. The logger must implement the `ILogger` interface (a basic working implementation can be found [here](../misc/logger.md)).
+HiveMindBridge uses a TCP socket underneath and requires that the user provide a port for the connection. The second input argument is a logger that must be injected. The logger must implement the `ILogger` interface (a basic working implementation can be found [here](logger.md)).
 
 ## Full example
 

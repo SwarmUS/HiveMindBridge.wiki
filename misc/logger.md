@@ -1,6 +1,6 @@
 # A basic logger
 
-The following listing is an example of a logger that can be injected upon constructing a `HiveMindBridge` object. This implementation uses the ROS logger. Feel free to use this as a base and modify it for your needs.
+The following listing is an example of a logger that can be injected upon constructing a `HiveMindBridge` object. This implementation simply wraps the ROS logger. Feel free to use this as a base and modify it for your needs. Depending on your implementation needs, you might want to use other logging techniques that do not depend on ROS.
 
 ```cpp
 #include "ros/ros.h"
